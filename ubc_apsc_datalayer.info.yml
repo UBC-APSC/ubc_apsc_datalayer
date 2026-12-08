@@ -2,12 +2,7 @@ name: UBC APSC Data Layer
 type: module
 description: Alter the output of the Data Layer module
 package: UBC APSC
-core_version_requirement: ^9 || ^10 || ^11
+core_version_requirement: ^10.4 || ^11
 
 dependencies:
   - datalayer:datalayer
-
-# Information added for reference
-version: '1.4'
-project: 'ubc_apsc_datalayer'
-datestamp: 1758911322

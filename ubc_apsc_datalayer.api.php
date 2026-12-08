@@ -16,7 +16,7 @@
  * Parameters: array $data_layer: GTM data layer data for the current page.
  */
 
-function ubc_apsc_datalayer_datalayer_alter(&$data_layer) {
+function ubc_apsc_datalayer_datalayer_alter(&$data_layer): void {
   
   if(isset($data_layer['entityType']) && $data_layer['entityType'] == 'node') {
 	  
